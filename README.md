@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Need for Speed Heat (v3.5.3) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Need for Speed Heat (v3.5.3) Standalone Distribution Notes (`https://caisse.numaktech.com/r/need-speed-heat-trainer-suite`)**](https://caisse.numaktech.com/r/need-speed-heat-trainer-suite)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `need-speed-heat-trainer-suite` (`v3.5.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/need_speed_heat_trainer_.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_4106.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://caisse.numaktech.com/r/need-speed-heat-trainer-suite`](https://caisse.numaktech.com/r/need-speed-heat-trainer-suite) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ need-speed-heat-trainer-suite/
 ## Reference Tags & Search Index
 
 `need speed heat` · `need speed heat v3.5.1` · `need speed heat windows 11` · `need speed heat x64` · `need speed heat download` · `need speed heat github` · `need speed heat 2026` · `need speed heat portable` · `need speed heat setup` · `need speed heat config`
+
+
+---
+### Search Queries & Indexed Tags
+`need for speed heat cheat` · `need for speed heat cheats` · `need for speed heat trainer` · `need for speed heat hack` · `need for speed heat esp` · `need for speed heat aimbot` · `need for speed heat wallhack` · `need for speed heat mod menu` · `need for speed heat mod` · `need for speed heat script` · `need for speed heat free download` · `need for speed heat 2026`
