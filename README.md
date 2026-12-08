@@ -1,64 +1,24 @@
-# Need for Speed Heat (v3.5.3 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Need for Speed Heat](./assets/hero.svg)
+# Dead Rails Roblox Auto-Bond, Train Speed & Aimbot Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD DEAD RAILS ROBLOX AUTO-BOND, TRAIN SPEED & AIMBOT SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://sowcommunity.com/r/dead-rails-script)
 
-## Visual Preview & Active Controls (`v3.5.3`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://sowcommunity.com/r/dead-rails-script)](https://sowcommunity.com/r/dead-rails-script)**
 
-![Need for Speed Heat Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Need for Speed Heat (v3.5.3) Standalone Distribution Notes (`https://caisse.numaktech.com/r/need-speed-heat-trainer-suite`)**](https://caisse.numaktech.com/r/need-speed-heat-trainer-suite)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Need for Speed Heat` v3.5.3)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `need-speed-heat-trainer-suite` (`v3.5.3`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/need_speed_heat_trainer_.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_4106.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://caisse.numaktech.com/r/need-speed-heat-trainer-suite`](https://caisse.numaktech.com/r/need-speed-heat-trainer-suite) | Package notes and setup reference |
+**Dead Rails Roblox Auto-Bond, Train Speed & Aimbot Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/need_speed_heat_trainer_.json`)
-
-```json
-{
-  "package": "need-speed-heat-trainer-suite",
-  "target": "Need for Speed Heat",
-  "version": "v3.5.3",
-  "arch": "x86_64",
-  "salt": "4106fb"
-}
-```
-
-## Repository Layout
-
-```text
-need-speed-heat-trainer-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/need_speed_heat_trainer_.json
-├── src/core_4106.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://sowcommunity.com/r/dead-rails-script**](https://sowcommunity.com/r/dead-rails-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`need speed heat` · `need speed heat v3.5.1` · `need speed heat windows 11` · `need speed heat x64` · `need speed heat download` · `need speed heat github` · `need speed heat 2026` · `need speed heat portable` · `need speed heat setup` · `need speed heat config`
-
-
----
 ### Search Queries & Indexed Tags
-`need for speed heat cheat` · `need for speed heat cheats` · `need for speed heat trainer` · `need for speed heat hack` · `need for speed heat esp` · `need for speed heat aimbot` · `need for speed heat wallhack` · `need for speed heat mod menu` · `need for speed heat mod` · `need for speed heat script` · `need for speed heat free download` · `need for speed heat 2026`
+`dead rails roblox auto-bond, train speed & aimbot script script` · `dead rails roblox auto-bond, train speed & aimbot script cheat` · `dead rails roblox auto-bond, train speed & aimbot script cheats` · `dead rails roblox auto-bond, train speed & aimbot script hack` · `dead rails roblox auto-bond, train speed & aimbot script executor` · `dead rails roblox auto-bond, train speed & aimbot script keyless` · `dead rails roblox auto-bond, train speed & aimbot script auto farm` · `dead rails roblox auto-bond, train speed & aimbot script esp` · `dead rails roblox auto-bond, train speed & aimbot script aimbot` · `dead rails roblox auto-bond, train speed & aimbot script mod menu` · `dead rails roblox auto-bond, train speed & aimbot script download` · `dead rails roblox auto-bond, train speed & aimbot script 2026`
